@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: f2f19c60482aeba47b9604029c872120
+AssetOrigin:
+  serializedVersion: 1
+  productId: 112442
+  packageName: Alchemist House
+  packageVersion: 1.0
+  assetPath: Assets/BK_AlchemistHouse/Scripts/FreeCamera.cs
+  uploadId: 248818
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - move: {fileID: 4375784035749394748, guid: 5d3e2e6339b0b4945854db6a5c67fe2e, type: 3}
+  - rotate: {fileID: -71058067069426200, guid: 5d3e2e6339b0b4945854db6a5c67fe2e, type: 3}
+  - upDown: {fileID: 4869837950236774245, guid: 5d3e2e6339b0b4945854db6a5c67fe2e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

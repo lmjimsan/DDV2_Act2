@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 2d05d6816c7e42d4ebecde0aa22cc096
+timeCreated: 1520290973
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 112442
+  packageName: Alchemist House
+  packageVersion: 1.0
+  assetPath: Assets/BK_AlchemistHouse/Scripts/FreeCamera.cs
+  uploadId: 248818
